@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Portfolio - Landing Page</title>
+    <link rel="stylesheet" href="portfolio-style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-logo-title">
+            <img src="https://img.icons8.com/ios-filled/50/2e3192/briefcase.png" alt="Logo" class="logo">
+            <span class="navbar-title">BizPro Portfolio</span>
+        </div>
+        <ul class="navbar-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="login-btn" onclick="document.querySelector('.login-modal').style.display='flex'">Login</button>
+    </nav>
+
+    <!-- Landing Page Background -->
+    <div class="landing-bg">
+        <div class="landing-content">
+            <h1>Welcome to BizPro Portfolio</h1>
+            <p>Showcasing your business, skills, and projects with style and professionalism.</p>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="portfolio-section about-section">
+        <div class="section-content">
+            <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?auto=format&fit=crop&w=200&q=80" alt="Profile" class="profile-pic">
+            <div>
+                <h2>About Me</h2>
+                <p>Hello! I'm Harsha, a passionate business consultant and entrepreneur. I help companies grow by leveraging technology, design, and strategic thinking. My portfolio showcases my journey, skills, and the projects I've delivered for clients worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="portfolio-section services-section">
+        <h2>Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">💼</span>
+                <h3>Business Consulting</h3>
+                <p>Expert advice to help your business grow, optimize operations, and increase profitability.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🌐</span>
+                <h3>Web Development</h3>
+                <p>Modern, responsive websites and web apps tailored to your business needs and brand.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">📈</span>
+                <h3>Market Analysis</h3>
+                <p>In-depth research and analytics to identify opportunities and drive business decisions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="portfolio-section projects-section">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Project 1">
+                <div class="project-info">
+                    <h3>Startup Launchpad</h3>
+                    <p>Developed a SaaS platform for startups to manage operations, track KPIs, and collaborate efficiently.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Project 2">
+                <div class="project-info">
+                    <h3>Consulting Website</h3>
+                    <p>Designed and built a professional website for a consulting firm, increasing their online leads by 40%.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80" alt="Project 3">
+                <div class="project-info">
+                    <h3>Market Analytics Tool</h3>
+                    <p>Created a dashboard for real-time market analytics, empowering clients to make data-driven decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="portfolio-section contact-section">
+        <h2>Contact</h2>
+        <form class="contact-form" onsubmit="event.preventDefault();alert('Message sent!');">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    </div>
+
+    <!-- Login Modal/Form -->
+    <div class="login-modal" style="display:none;">
+        <form class="login-form" onsubmit="event.preventDefault();alert('Login submitted!');">
+            <h2>Login</h2>
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Sign In</button>
+            <span class="close-modal" onclick="document.querySelector('.login-modal').style.display='none'">&times;</span>
+        </form>
+    </div>
+</body>
+</html>
